@@ -245,7 +245,7 @@
     <div class="hero-proof">
       <div class="proof-stat"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proof1">Respond fast. Look professional.</span></div>
       <div class="proof-stat"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proof2">One tap to accept, sign, and pay</span></div>
-      <div class="proof-stat"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proof3">Just $39/mo</span></div>
+      <div class="proof-stat"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proof3">Just $39.99/mo</span></div>
     </div>
     <div class="hero-form">
       <a href="https://app.usesparkly.com/signup" class="btn-primary" style="display:inline-block; text-decoration:none; padding:16px 36px;">Start Your Free Trial →</a>
@@ -394,10 +394,9 @@
   <div class="pricing-inner">
     <p class="section-eyebrow" data-i18n="price_eyebrow">Simple pricing</p>
     <h2 class="section-title" data-i18n="price_title">One plan. No surprises.</h2>
-    <p class="pricing-subtitle" data-i18n="price_sub">Early access members lock in founding pricing for as long as they stay subscribed.</p>
+    <p class="pricing-subtitle" data-i18n="price_sub">Everything you need to send proposals and get paid.</p>
     <div class="pricing-card">
-      <div class="pricing-badge" data-i18n="price_badge">✦ Founding Member Rate</div>
-      <div class="price-amount">$39</div>
+      <div class="price-amount">$39.99</div>
       <p class="price-period" data-i18n="price_period">/month</p>
       <p class="price-compare" data-i18n="price_compare">vs. <strong>$59–$149/mo</strong> for most competing tools</p>
       <ul class="feature-list">
@@ -408,8 +407,9 @@
         <li><div class="check">✓</div><span data-i18n="pl7">Cleaning-specific templates included</span></li>
         <li><div class="check">✓</div><span data-i18n="pl8">Mobile-friendly — works on any device</span></li>
       </ul>
-      <a href="https://app.usesparkly.com/signup" class="btn-full" style="display:block; text-align:center; text-decoration:none;">Start Your Free Trial →</a>
-      <p class="pricing-note"><span>14-day free trial. No credit card required.</span> <a href="privacy.html">Privacy Policy</a>.</p>
+      <a href="https://app.usesparkly.com/signup" class="btn-full" style="display:block; text-align:center; text-decoration:none;" data-i18n="trial_btn">Start your free trial</a>
+      <p class="pricing-note"><span data-i18n="trial_note">14 days free. No credit card needed. Then $39.99/month. Cancel anytime.</span> <a href="privacy.html">Privacy Policy</a>.</p>
+      <p class="pricing-note" data-i18n="app_lang_note">&nbsp;</p>
     </div>
   </div>
 </section>
@@ -417,13 +417,13 @@
 <!-- FINAL CTA -->
 <section class="final-cta">
   <h2 class="section-title" data-i18n="final_title">Ready to be the easiest<br /><em>yes your clients ever made?</em></h2>
-  <p data-i18n="final_sub">Join the waitlist. First 100 members lock in $39/mo for as long as they stay subscribed.</p>
+  <p data-i18n="final_sub">Try Sparkly free for 14 days.</p>
   <div class="final-form">
-    <a href="https://app.usesparkly.com/signup" class="btn-amber" style="text-decoration:none;">Start Your Free Trial →</a>
+    <a href="https://app.usesparkly.com/signup" class="btn-amber" style="text-decoration:none;" data-i18n="trial_btn">Start your free trial</a>
   </div>
-  <p class="final-note" style="margin-top:16px;">14-day free trial. No credit card required. <a href="privacy.html">Privacy Policy</a>.</p>
+  <p class="final-note" style="margin-top:16px;"><span data-i18n="trial_note">14 days free. No credit card needed. Then $39.99/month. Cancel anytime.</span> <a href="privacy.html">Privacy Policy</a>.</p>
+  <p class="final-note" data-i18n="app_lang_note">&nbsp;</p>
 </section>
-
 <!-- FOOTER -->
 <footer>
   <div class="logo"><img src="logo.png" alt="Sparkly"> Sparkly</div>
@@ -446,7 +446,7 @@
   <div class="modal">
     <div class="modal-icon">✨</div>
     <h3 data-i18n="modal_h">You're on the list!</h3>
-    <p data-i18n="modal_p">We'll email you at <strong id="confirmedEmail"></strong> the moment Sparkly launches. Your founding rate of <strong>$39/mo</strong> is reserved for as long as you stay subscribed.</p>
+    <p data-i18n="modal_p">We'll email you at <strong id="confirmedEmail"></strong> with next steps.</p>
     <span class="modal-close" onclick="closeModal()" data-i18n="modal_close">Close</span>
   </div>
 </div>
@@ -455,16 +455,19 @@
   // ── TRANSLATIONS ──
   const translations = {
     en: {
-      nav_cta: "Join the Waitlist",
+      nav_cta: "Start Free Trial",
       badge: "Built for solo residential cleaners",
       h1: 'Be the first to respond.<br /><em>Make it easy to say yes.</em>',
       hero_sub: 'Homeowners hire whoever responds fast, sounds confident, and makes the process easy. Sparkly helps you send a professional proposal in a few clicks — with a one-tap accept, sign, and pay button. Win more jobs before price even comes up.',
       proof1: "Respond fast. Look professional.",
       proof2: "One tap to accept, sign, and pay",
-      proof3: "Just $39/mo",
-      btn_waitlist: "Join the Waitlist →",
+      proof3: "Just $39.99/mo",
+      trial_btn: "Start your free trial",
+trial_note: "14 days free. No credit card needed. Then $39.99/month. Cancel anytime.",
+app_lang_note: "&nbsp;",
+      btn_waitlist: "Start your free trial",
       consent: "I agree to receive updates about Sparkly. No spam, unsubscribe anytime.",
-      form_note: '🚀 <strong>Sparkly is coming soon.</strong> Join the waitlist today and be first to know when we launch — your founding rate of $39/mo is locked in the moment you sign up. No credit card required.',
+      form_note: '14 days free. No credit card needed. Then $39.99/month. Cancel anytime.',
       strip1: "Privacy and security as a foundation",
       strip2: "Works on any phone or laptop",
       strip3: "Proposals in a few short clicks",
@@ -499,8 +502,7 @@
       insight_attr: "A pattern seen consistently across successful solo cleaning businesses",
       price_eyebrow: "Simple pricing",
       price_title: "One plan. No surprises.",
-      price_sub: "Early access members lock in founding pricing for as long as they stay subscribed.",
-      price_badge: "✦ Founding Member Rate",
+      price_sub: "Everything you need to send proposals and get paid.",
       price_period: "/month",
       price_compare: 'vs. <strong>$59–$149/mo</strong> for most competing tools',
       pl1: "Unlimited proposals — send as many as you need",
@@ -510,28 +512,31 @@
       pl7: "Cleaning-specific templates included",
       pl8: "Mobile-friendly — works on any device",
       consent_short: "I agree to receive updates about Sparkly. Unsubscribe anytime.",
-      btn_lock: "Join the Waitlist — Lock In $39/mo",
+      btn_lock: "Start your free trial",
       price_note: "No credit card required. We'll email you when we launch.",
       privacy_link: "Privacy Policy",
       final_title: 'Ready to be the easiest<br /><em>yes your clients ever made?</em>',
-      final_sub: "Join the waitlist. First 100 members lock in $39/mo for as long as they stay subscribed.",
+      final_sub: "Try Sparkly free for 14 days.",
       final_note: 'By signing up you agree to receive updates about Sparkly. <a href="privacy.html">Privacy Policy</a>.',
       footer: "© 2026 Sparkly. Built for solo residential cleaning businesses.",
       modal_h: "You're on the list!",
-      modal_p: 'We\'ll email you at <strong id="confirmedEmail"></strong> the moment Sparkly launches. Your founding rate of <strong>$39/mo</strong> is reserved for as long as you stay subscribed.',
+      modal_p: 'We\'ll email you at <strong id="confirmedEmail"></strong> with next steps.',
       modal_close: "Close"
     },
     es: {
-      nav_cta: "Únete a la lista",
+      nav_cta: "Prueba gratis",
       badge: "Creado para limpiadoras independientes",
       h1: 'Sé la primera en responder.<br /><em>Haz que sea fácil decir que sí.</em>',
       hero_sub: 'Los clientes contratan a quien responde rápido, suena seguro y hace el proceso fácil. Sparkly te ayuda a enviar una propuesta profesional en pocos clics — con un botón de aceptar, firmar y pagar con un solo toque. Gana más trabajos antes de que el precio sea el tema.',
       proof1: "Responde rápido. Luce profesional.",
       proof2: "Un toque para aceptar, firmar y pagar",
-      proof3: "Solo $39/mes",
-      btn_waitlist: "Únete a la lista →",
+      proof3: "Solo $39.99/mes",
+      trial_btn: "Comienza tu prueba gratis",
+trial_note: "14 días gratis. Sin tarjeta de crédito. Después, $39.99 al mes. Cancela cuando quieras.",
+app_lang_note: "La app está disponible en inglés por ahora.",
+      btn_waitlist: "Comienza tu prueba gratis",
       consent: "Acepto recibir novedades sobre Sparkly. Sin spam, cancela cuando quieras.",
-      form_note: '🚀 <strong>Sparkly llega pronto.</strong> Únete hoy y sé la primera en saber cuándo lanzamos — tu precio fundador de $39/mes queda reservado desde el momento en que te registras. Sin tarjeta de crédito.',
+      form_note: '14 días gratis. Sin tarjeta de crédito. Después, $39.99 al mes. Cancela cuando quieras.',
       strip1: "Privacidad y seguridad como base",
       strip2: "Funciona en cualquier teléfono o computadora",
       strip3: "Propuestas en pocos clics",
@@ -566,8 +571,7 @@
       insight_attr: "Un patrón visto constantemente en negocios de limpieza independientes exitosos",
       price_eyebrow: "Precio sencillo",
       price_title: "Un plan. Sin sorpresas.",
-      price_sub: "Las primeras en registrarse bloquean el precio fundador mientras mantengan su suscripción.",
-      price_badge: "✦ Precio de Miembro Fundador",
+      price_sub: "Todo lo que necesitas para enviar propuestas y cobrar.",
       price_period: "/mes",
       price_compare: 'vs. <strong>$59–$149/mes</strong> de la mayoría de las herramientas',
       pl1: "Propuestas ilimitadas — envía todas las que necesites",
@@ -577,15 +581,15 @@
       pl7: "Plantillas específicas para limpieza incluidas",
       pl8: "Compatible con cualquier dispositivo",
       consent_short: "Acepto recibir novedades sobre Sparkly. Cancela cuando quieras.",
-      btn_lock: "Únete a la lista — Asegura $39/mes",
+      btn_lock: "Comienza tu prueba gratis",
       price_note: "Sin tarjeta de crédito. Te avisamos cuando lancemos.",
       privacy_link: "Política de Privacidad",
       final_title: '¿Lista para ser el sí más fácil<br /><em>que tus clientes hayan dado?</em>',
-      final_sub: "Únete a la lista. Las primeras 100 aseguran $39/mes mientras mantengan su suscripción.",
+      final_sub: "Prueba Sparkly gratis por 14 días.",
       final_note: 'Al registrarte aceptas recibir novedades de Sparkly. <a href="privacy.html">Política de Privacidad</a>.',
       footer: "© 2026 Sparkly. Creado para limpiadoras independientes.",
       modal_h: "¡Estás en la lista!",
-      modal_p: 'Te escribiremos a <strong id="confirmedEmail"></strong> en cuanto Sparkly lance. Tu precio fundador de <strong>$39/mes</strong> está reservado mientras mantengas tu suscripción.',
+      modal_p: 'Te escribiremos a <strong id="confirmedEmail"></strong> con los siguientes pasos.',
       modal_close: "Cerrar"
     }
   };
